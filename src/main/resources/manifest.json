@@ -1,0 +1,22 @@
+{
+    "Group": "vtallen",
+    "Name": "HytaleLogger",
+    "Version": "0.0.2",
+    "Description": "A plugin exploring what gameplay data can be logged in Hytale",
+    "Authors": [
+        {
+            "Name": "Vincent Allen"
+        }
+    ],
+    "Website": "vtallen.com",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "com.vtallen.hytalelogger.ExamplePlugin",
+    "IncludesAssetPack": true
+}
