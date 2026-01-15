@@ -1,7 +1,7 @@
 {
     "Group": "vtallen",
     "Name": "HytaleLogger",
-    "Version": "0.0.2",
+    "Version": "0.0.3",
     "Description": "A plugin exploring what gameplay data can be logged in Hytale",
     "Authors": [
         {
@@ -17,6 +17,6 @@
         
     },
     "DisabledByDefault": false,
-    "Main": "com.vtallen.hytalelogger.ExamplePlugin",
+    "Main": "com.vtallen.hytalelogger.HytaleLogger",
     "IncludesAssetPack": true
 }

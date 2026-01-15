@@ -1,4 +1,4 @@
-\# Hytale Logger
+# Hytale Logger
 
 ---
 
