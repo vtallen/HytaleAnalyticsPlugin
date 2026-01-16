@@ -9,13 +9,14 @@ import javax.annotation.Nonnull;
  * This class serves as the entrypoint for your plugin. Use the setup method to register into game registries or add
  * event listeners.
  */
-public class HytaleLogger extends JavaPlugin {
+public class PluginMain extends JavaPlugin {
 
     private static final com.hypixel.hytale.logger.HytaleLogger LOGGER = com.hypixel.hytale.logger.HytaleLogger.forEnclosingClass();
 
-    public HytaleLogger(@Nonnull JavaPluginInit init) {
+    public PluginMain(@Nonnull JavaPluginInit init) {
         super(init);
         LOGGER.atInfo().log("Hello from " + this.getName() + " version " + this.getManifest().getVersion().toString());
+        HytaleLogInterceptor.start();
     }
 
     @Override

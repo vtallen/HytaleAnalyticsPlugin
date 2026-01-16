@@ -17,6 +17,6 @@
         
     },
     "DisabledByDefault": false,
-    "Main": "com.vtallen.hytalelogger.HytaleLogger",
+    "Main": "com.vtallen.hytalelogger.PluginMain",
     "IncludesAssetPack": true
 }
