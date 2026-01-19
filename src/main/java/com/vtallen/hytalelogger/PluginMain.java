@@ -16,7 +16,7 @@ public class PluginMain extends JavaPlugin {
     public PluginMain(@Nonnull JavaPluginInit init) {
         super(init);
         LOGGER.atInfo().log("Hello from " + this.getName() + " version " + this.getManifest().getVersion().toString());
-        HytaleLogInterceptor.start();
+        HytaleLogAggregator.start();
     }
 
     @Override
